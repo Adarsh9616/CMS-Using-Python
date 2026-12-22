@@ -46,7 +46,6 @@ class Customer:
     @staticmethod
     def loadfromPickle():
         f = open("C://Users//Adarsh//Desktop//mypickle.txt", "rb")
-        Customer.cuslist = pickle.load(f)
         f.close()
 
 # PL
